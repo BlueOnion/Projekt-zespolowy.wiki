@@ -4,3 +4,8 @@ Projekt bazy danych główne założenia:
 - każdy zarejestrowany użytkownik może wyszukać interesujący go odczynnik i wysłać prośbę o wypożyczenie do jego właściciela
 
 W projekcie wykorzystujemy framework Python Flask oraz bazy danych Sqlite3. Dodatkowo w tworzeniu strony wykorzystamy elementy Java Script i Html.
+
+W skład zespołu wchodzą:
+- Agnieszka Baranowska
+- Łukasz Jackiewicz
+- Aleksandra Burkiewicz
