@@ -19,3 +19,4 @@ Do zrobienia:
 - dodawania/usuwanie wpisów
 - kontakt między użytkownikami
 - rezerwacja/wypożyczanie wpisu
+- wyszukiwanie
