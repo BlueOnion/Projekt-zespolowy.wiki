@@ -9,3 +9,13 @@ W skład zespołu wchodzą:
 - Agnieszka Baranowska
 - Łukasz Jackiewicz
 - Aleksandra Burkiewicz
+
+Już jest:
+- system logowania
+- wstępny wygląd strony
+- główna mechanika
+
+Do zrobienia:
+- dodawania/usuwanie wpisów
+- kontakt między użytkownikami
+- rezerwacja/wypożyczanie wpisu
